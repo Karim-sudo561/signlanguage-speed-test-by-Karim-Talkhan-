@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101827">
+<title>SignLanguage Speed Test | Karim Talkhan</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="ambient a1"></div><div class="ambient a2"></div>
+<header class="topbar">
+  <a class="brand" href="#" aria-label="الرئيسية"><span class="brand-mark">✋</span><span><b>SignLanguage</b><small> SPEED TEST</small></span></a>
+  <div class="top-actions"><button id="themeBtn" class="icon-btn" title="تغيير المظهر" aria-label="تغيير المظهر">☀️</button><span class="byline">by <b>Karim Talkhan</b></span></div>
+</header>
+<main class="shell">
+  <section id="welcome" class="screen active">
+    <div class="hero">
+      <div class="eyebrow"><span class="pulse"></span> تحدّى سرعتك · تعلّم · استمتع</div>
+      <h1>خلّي عينيك <span>أسرع</span><br>وعقلك يترجم الإشارة</h1>
+      <p>اختبر قدرتك على قراءة حروف لغة الإشارة، ونافس نفسك في تحديات ممتعة.</p>
+      <div class="name-box"><label for="playerName">اكتب اسمك قبل البداية</label><div class="name-row"><input id="playerName" maxlength="24" placeholder="اسم اللاعب..." autocomplete="given-name"><button id="enterBtn" class="primary">ابدأ التجربة <span>←</span></button></div></div>
+      <div class="hero-stats"><div><b>28</b><small>كلمة في الجولة</small></div><i></i><div><b>5–100</b><small>مستويات السرعة</small></div><i></i><div><b>∞</b><small>إعادة العرض</small></div></div>
+    </div>
+    <div class="hero-art"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="floating-card fc-top">✦ تعلّم بسرعة</div><div class="hand-emoji">🤟</div><div class="floating-card fc-bottom">SIGN • LEARN • PLAY</div></div>
+  </section>
+
+  <section id="menu" class="screen">
+    <div class="section-head"><div><div class="eyebrow">أهلاً <b id="helloName"></b></div><h2>اختار التحدّي بتاعك</h2><p>ابدأ بالتدريب على الأبجدية أو ادخل تحدي الكلمات.</p></div><button class="text-btn" id="changeName">تغيير الاسم ↻</button></div>
+    <div class="mode-grid">
+      <button class="mode-card english" data-mode="english"><span class="mode-icon">🇬🇧</span><span class="mode-tag">26 LETTERS</span><h3>الأبجدية الإنجليزية</h3><p>تدرّب على سرعة التعرّف على حروف A إلى Z بلغة الإشارة.</p><span class="card-link">ابدأ التدريب <b>←</b></span></button>
+      <button class="mode-card arabic" data-mode="arabic"><span class="mode-icon">🇪🇬</span><span class="mode-tag">الأبجدية العربية</span><h3>الأبجدية العربية</h3><p>اختبر سرعتك في معرفة الحروف العربية من صور الإشارات.</p><span class="card-link">ابدأ التدريب <b>←</b></span></button>
+      <button class="mode-card words" data-mode="words"><span class="mode-icon">⚡</span><span class="mode-tag">28 WORDS / ROUND</span><h3>تحدّي الكلمات</h3><p>شاهد حروف الكلمة واحدًا تلو الآخر، واكتب الكلمة كاملة.</p><span class="card-link">ابدأ التحدي <b>←</b></span></button>
+    </div>
+    <div class="menu-footer"><span>💡 تقدر ترجع للقائمة وتختار تدريبًا مختلفًا في أي وقت.</span><span id="poolInfo"></span></div>
+  </section>
+
+  <section id="practice" class="screen">
+    <div class="game-top"><button class="back-btn" id="practiceBack">← القائمة</button><div class="game-title"><span class="live-dot"></span><b id="practiceTitle">تدريب الأبجدية</b></div><div class="counter-pill" id="practiceCount">1 / 26</div></div>
+    <div class="practice-layout">
+      <div class="practice-main panel">
+        <div class="eyebrow">شاهد الإشارة واكتب الحرف الصحيح</div>
+        <div class="letter-stage"><div class="letter-glow"></div><img id="practiceImage" alt="صورة حرف لغة الإشارة"><div class="letter-placeholder" id="practiceFallback">✋</div></div>
+        <div class="answer-area"><label id="practicePrompt" for="practiceInput">ما الحرف الذي تراه؟</label><div class="answer-row"><input id="practiceInput" maxlength="2" placeholder="اكتب الحرف هنا"><button id="practiceCheck" class="primary">تحقّق</button></div><div id="practiceFeedback" class="feedback" aria-live="polite"></div></div>
+        <div class="practice-controls"><button id="practicePrev" class="secondary">السابق</button><button id="practiceNext" class="secondary">التالي ←</button><button id="practiceShuffle" class="secondary">🔀 ترتيب عشوائي</button></div>
+      </div>
+      <aside class="panel progress-panel"><h3>تقدّمك</h3><div class="big-progress"><b id="practiceScore">0</b><small>إجابة صحيحة</small></div><div class="progress-track"><span id="practiceBar"></span></div><p id="practiceProgressText">ابدأ وجمّع إجابات صحيحة.</p><div class="tip">💡 <b>نصيحة:</b> ركّز على شكل الأصابع واتجاه اليد، وخد وقتك في البداية.</div></aside>
+    </div>
+  </section>
+
+  <section id="wordGame" class="screen">
+    <div class="game-top"><button class="back-btn" id="wordsBack">← القائمة</button><div class="game-title"><span class="live-dot"></span><b>تحدّي الكلمات</b></div><div class="counter-pill">الجولة <b id="roundNo">1</b></div></div>
+    <div class="game-dashboard">
+      <div class="metric"><small>الإجابات الصحيحة</small><b id="correctCount">0</b><span>من إجمالي الجولات</span></div>
+      <div class="metric"><small>كلمات الجولة</small><b><span id="roundProgress">0</span><em> / 28</em></b><span>كمّل الجولة للنهاية</span></div>
+      <div class="metric speed-metric"><label for="speedRange">سرعة عرض الحروف <b id="speedValue">35</b></label><input id="speedRange" type="range" min="5" max="100" value="35"><div class="range-labels"><span>بطيئة 5</span><span>سريعة 100</span></div></div>
+    </div>
+    <div class="word-panel panel">
+      <div class="word-panel-head"><div><div class="eyebrow">شاهد الحروف بالترتيب</div><h2>إيه الكلمة؟</h2></div><div class="word-index">كلمة <b id="wordIndex">1</b><span> / 28</span></div></div>
+      <div class="letters-stage" id="lettersStage"><div class="letter-card"><span>جاهز؟</span></div></div>
+      <div class="playback-row"><button id="replayBtn" class="secondary">↻ إعادة عرض الكلمة</button><button id="pauseBtn" class="secondary">Ⅱ إيقاف مؤقت</button><span id="playState">العرض تلقائي</span></div>
+      <div class="word-answer"><label for="wordInput">اكتب الكلمة التي شاهدتها</label><div class="answer-row"><input id="wordInput" placeholder="اكتب الكلمة هنا..." autocomplete="off"><button id="submitWord" class="primary">تأكيد الإجابة</button></div><div id="wordFeedback" class="feedback" aria-live="polite"></div></div>
+    </div>
+    <div class="game-bottom"><div class="encourage" id="encourage">يلا يا <b class="player-slot"></b>، ورّينا سرعتك! 🚀</div><div class="round-actions"><button id="skipWord" class="text-btn">تخطي الكلمة</button><button id="newRound" class="secondary hidden">ابدأ جولة جديدة ↻</button></div></div>
+  </section>
+
+  <section id="result" class="screen">
+    <div class="result-card panel"><div class="result-icon">🏆</div><div class="eyebrow">إنجاز جديد</div><h2>عاش يا <span id="resultName"></span>!</h2><p>خلصت الجولة بنجاح. كل محاولة بتخليك أسرع وأقوى.</p><div class="result-stats"><div><b id="resultScore">0</b><small>إجابة صحيحة</small></div><div><b>28</b><small>كلمة في الجولة</small></div></div><button id="nextRound" class="primary">جولة جديدة <span>←</span></button><button id="resultMenu" class="text-btn">العودة للقائمة</button></div>
+  </section>
+</main>
+<a class="whatsapp" href="https://wa.me/201116886526?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20%D9%83%D8%B1%D9%8A%D9%85%D8%8C%20%D8%AD%D8%A8%D9%8A%D8%AA%20%D8%A3%D9%82%D9%8A%D9%85%20%D9%84%D8%B9%D8%A8%D8%A9%20SignLanguage%20Speed%20Test" target="_blank" rel="noopener" title="تواصل أو قيّم اللعبة عبر واتساب"><span>☏</span><small>قيّم اللعبة</small></a>
+<footer>© 2026 <b>SignLanguage Speed Test</b> · by Karim Talkhan</footer>
+<script src="words.js"></script><script src="script.js"></script>
+</body></html>
