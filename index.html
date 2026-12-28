@@ -29,7 +29,7 @@
     <div class="mode-grid">
       <button class="mode-card english" data-mode="english"><span class="mode-icon">🇬🇧</span><span class="mode-tag">26 LETTERS</span><h3>الأبجدية الإنجليزية</h3><p>تدرّب على سرعة التعرّف على حروف A إلى Z بلغة الإشارة.</p><span class="card-link">ابدأ التدريب <b>←</b></span></button>
       <button class="mode-card arabic" data-mode="arabic"><span class="mode-icon">🇪🇬</span><span class="mode-tag">الأبجدية العربية</span><h3>الأبجدية العربية</h3><p>اختبر سرعتك في معرفة الحروف العربية من صور الإشارات.</p><span class="card-link">ابدأ التدريب <b>←</b></span></button>
-      <button class="mode-card words" data-mode="words"><span class="mode-icon">⚡</span><span class="mode-tag">28 WORDS / ROUND</span><h3>تحدّي الكلمات</h3><p>شاهد حروف الكلمة واحدًا تلو الآخر، واكتب الكلمة كاملة.</p><span class="card-link">ابدأ التحدي <b>←</b></span></button>
+      <button class="mode-card words" data-mode="words"><span class="mode-icon">⚡</span><span class="mode-tag">28 WORDS / ROUND</span><h3>تحدّي الكلمات</h3><p>شاهد الحروف، وبعد اختفائها حاول تذكّر الكلمة واكتبها.</p><span class="card-link">ابدأ التحدي <b>←</b></span></button>
     </div>
     <div class="menu-footer"><span>💡 تقدر ترجع للقائمة وتختار تدريبًا مختلفًا في أي وقت.</span><span id="poolInfo"></span></div>
   </section>
@@ -57,7 +57,7 @@
     <div class="word-panel panel">
       <div class="word-panel-head"><div><div class="eyebrow">شاهد الحروف بالترتيب</div><h2>إيه الكلمة؟</h2></div><div class="word-index">كلمة <b id="wordIndex">1</b><span> / 28</span></div></div>
       <div class="letters-stage" id="lettersStage"><div class="letter-card"><span>جاهز؟</span></div></div>
-      <div class="playback-row"><button id="replayBtn" class="secondary">↻ إعادة عرض الكلمة</button><button id="pauseBtn" class="secondary">Ⅱ إيقاف مؤقت</button><span id="playState">العرض تلقائي</span></div>
+      <div class="playback-row"><button id="replayBtn" class="secondary">↻ إعادة الكلمة</button><button id="pauseBtn" class="secondary">Ⅱ إيقاف مؤقت</button><span id="playState">العرض تلقائي</span></div>
       <div class="word-answer"><label for="wordInput">اكتب الكلمة التي شاهدتها</label><div class="answer-row"><input id="wordInput" placeholder="اكتب الكلمة هنا..." autocomplete="off"><button id="submitWord" class="primary">تأكيد الإجابة</button></div><div id="wordFeedback" class="feedback" aria-live="polite"></div></div>
     </div>
     <div class="game-bottom"><div class="encourage" id="encourage">يلا يا <b class="player-slot"></b>، ورّينا سرعتك! 🚀</div><div class="round-actions"><button id="skipWord" class="text-btn">تخطي الكلمة</button><button id="newRound" class="secondary hidden">ابدأ جولة جديدة ↻</button></div></div>
